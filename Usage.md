@@ -1,4 +1,3 @@
-## Usage
 If you have a WebForms project you want to convert to NET Core, proceed as follows:
 
 First convert your Project to a SDK Project. Please keep a backup of the old non SDK style
