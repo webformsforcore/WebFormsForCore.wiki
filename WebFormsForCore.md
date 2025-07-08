@@ -14,10 +14,6 @@ If you need support porting your project to .NET Core & WebFormsForCore, we prov
 40$ per hour. Please contact us via the LiveChat button on this page or via [WhatsApp](https://wa.me/41775080285).
 There is also a tutorial on Youtube on [how to convert a sample WebForms application to WebFormsForCore](https://youtu.be/wgg-FziIfNg). 
 
-## Source Code
-You can find the source code of [WebFormsForCore on GitHub](https://github.com/webformsforcore/WebFormsForCore). It is 
-licensed under a MIT license. We welcome contributions, please have a look into the issues if you want to contribute.
-
 ## Donating
 If you like WebFormsForCore, and it helped you save a lot of work, please consider to
 [sponsor us on GitHub](https://github.com/sponsors/webformsforcore)  or [donate to us with PayPal](https://www.paypal.com/donate/?hosted_button_id=KQCGG3NDJRR2S).
